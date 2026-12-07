@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://zaidhostinglogin208-blip.github.io/sitemap.xml
